@@ -73,6 +73,7 @@ These templates live in [srcpkgs/](srcpkgs/) but are not published, so you have 
 | --- | --- |
 | [font-times-new-roman](https://corefonts.sourceforge.net) | Restricted license: fonts can't be redistributed |
 | [obsidian](https://obsidian.md) | Restricted license: binaries can't be redistributed |
+| [packettracer](https://www.netacad.com/courses/packet-tracer) | Restricted license: Cisco EULA, the .deb must be downloaded from Cisco manually |
 | [PrismLauncher-offline](https://prismlauncher.org) | Prism Launcher patched to allow offline accounts, built locally only |
 
 ## Building templates yourself
@@ -89,7 +90,7 @@ cd void-packages
 sudo xbps-install -R hostdir/binpkgs ly
 ```
 
-Restricted packages (`obsidian`, `font-times-new-roman`) also need this before building:
+Restricted packages (`obsidian`, `packettracer`, `font-times-new-roman`) also need this before building:
 
 ```sh
 echo XBPS_ALLOW_RESTRICTED=yes >> etc/conf
