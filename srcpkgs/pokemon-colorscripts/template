@@ -1,0 +1,26 @@
+# Template file for 'pokemon-colorscripts'
+pkgname=pokemon-colorscripts
+version=20241019
+revision=1
+_commit=5802ff67520be2ff6117a0abc78a08501f6252ad
+wrksrc="pokemon-colorscripts-${_commit}"
+depends="python3"
+short_desc="CLI utility that prints unicode sprites of pokemon to the terminal"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="MIT"
+homepage="https://gitlab.com/phoneybadger/pokemon-colorscripts"
+distfiles="${homepage}/-/archive/${_commit}/pokemon-colorscripts-${_commit}.tar.gz"
+checksum=21164283452cab384c1c0512787947cfb3732f358aec09466c1819a6e70a946b
+
+do_install() {
+	vmkdir usr/lib/pokemon-colorscripts
+	vcopy colorscripts usr/lib/pokemon-colorscripts
+	vinstall pokemon.json 644 usr/lib/pokemon-colorscripts
+	vinstall pokemon-colorscripts.py 755 usr/lib/pokemon-colorscripts
+	vmkdir usr/bin
+	ln -s ../lib/pokemon-colorscripts/pokemon-colorscripts.py \
+		"${DESTDIR}/usr/bin/pokemon-colorscripts"
+	vman pokemon-colorscripts.1
+	vdoc README.md
+	vlicense LICENSE.txt
+}

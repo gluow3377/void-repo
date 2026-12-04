@@ -1,0 +1,29 @@
+# Template file for 'prboom-plus-um'
+pkgname=prboom-plus-um
+version=2.6.66
+revision=1
+build_wrksrc=prboom2
+build_style=cmake
+makedepends="MesaLib-devel SDL2-devel SDL2_image-devel SDL2_mixer-devel
+ SDL2_net-devel alsa-lib-devel dumb-devel fluidsynth-devel glu-devel
+ libmad-devel libvorbis-devel pcre-devel portmidi-devel zlib-devel"
+short_desc="Doom source port developed from the original PrBoom"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="GPL-2.0-or-later"
+homepage="https://github.com/coelckers/prboom-plus"
+changelog="https://raw.githubusercontent.com/coelckers/prboom-plus/master/prboom2/NEWS"
+distfiles="${homepage}/archive/refs/tags/v${version}.tar.gz"
+checksum=4b647b4b14c3fac00711e6bf19f996bbfe37754a3b9bb5be6791f0c3fd993438
+conflicts="prboom-plus>=0"
+nocross=yes
+
+pre_patch() {
+	# Fix line endings of file for patching
+	sed -i 's;\r;;g' src/gl_shader.c
+}
+
+post_install() {
+	vinstall ICONS/prboom-plus.desktop 644 usr/share/applications
+	vinstall ICONS/prboom-plus.svg 644 usr/share/icons/hicolor/scalable/apps
+	vinstall ICONS/prboom-plus.bash 644 usr/share/bash-completion/completions prboom-plus
+}
