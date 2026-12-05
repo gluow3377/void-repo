@@ -1,6 +1,6 @@
 # Template file for 'zen-browser'
 pkgname=zen-browser
-version=1.25b
+version=1.25.1b
 revision=1
 create_wrksrc=yes
 _llvmver=23
@@ -22,14 +22,14 @@ makedepends="nss-devel libjpeg-turbo-devel gtk+3-devel
  libXrender-devel libXcomposite-devel libSM-devel libXt-devel rust-std
  libXdamage-devel freetype-devel wasi-sdk alsa-lib-devel dbus-glib-devel
  pulseaudio-devel libXScrnSaver-devel sndio-devel jack-devel"
-depends="nss>=3.129 nspr>=4.39 desktop-file-utils hicolor-icon-theme pciutils libavcodec6"
+depends="nss>=3.133 nspr>=4.39 desktop-file-utils hicolor-icon-theme pciutils libavcodec6"
 short_desc="Privacy-focused web browser based on Firefox"
 maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
 license="GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND MPL-2.0"
 homepage="https://zen-browser.app/"
 changelog="https://github.com/zen-browser/desktop/releases/tag/${version}"
 distfiles="https://github.com/zen-browser/desktop/releases/download/${version}/zen.source.tar.zst"
-checksum=90e9e7628b15f61e26d53fb49adfe1e8dd17dd7d1510ff0b246938364f967b1e
+checksum=8f09c5fb6d6f5c1a2e3ea3909eb8fe0b655e296ce1de6e4e9c83a032f3c30075
 
 do_build() {
 	export AS="${CC}"
