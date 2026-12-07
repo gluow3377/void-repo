@@ -1,0 +1,48 @@
+# Template file for 'packettracer'
+# Cisco does not allow redistribution: download
+# CiscoPacketTracer_901_Ubuntu_64bit.deb from netacad.com and place it in
+# hostdir/sources/packettracer-9.0.1/ before building.
+pkgname=packettracer
+version=9.0.1
+revision=1
+archs="x86_64"
+create_wrksrc=yes
+depends="bash fuse xdg-utils desktop-file-utils shared-mime-info
+ gtk-update-icon-cache hicolor-icon-theme"
+short_desc="Cross-platform visual network simulation tool by Cisco"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="custom:Cisco-EULA"
+homepage="https://www.netacad.com/courses/packet-tracer"
+distfiles="CiscoPacketTracer_901_Ubuntu_64bit.deb"
+checksum=3683dd87e779885372ae9a35c1a6e594d12f493e649e7c697408729c1459479b
+restricted=yes
+repository=nonfree
+nostrip=yes
+noshlibprovides=yes
+
+do_install() {
+	chmod 0755 opt/pt/packettracer.AppImage
+	vinstall opt/pt/packettracer.AppImage 0755 opt/pt
+
+	vbin ${FILESDIR}/packettracer.sh packettracer
+
+	# Icons, MIME types and the licence are shipped inside the AppImage.
+	local _appdir="${wrksrc}/appimage-extract"
+	mkdir -p "${_appdir}"
+	( cd "${_appdir}" && "${wrksrc}/opt/pt/packettracer.AppImage" --appimage-extract 'usr/share' >/dev/null )
+	( cd "${_appdir}" && "${wrksrc}/opt/pt/packettracer.AppImage" --appimage-extract 'license.txt' >/dev/null )
+
+	vinstall "${_appdir}/squashfs-root/usr/share/icons/hicolor/48x48/apps/app.png" 0644 \
+		usr/share/icons/hicolor/48x48/apps packettracer.png
+	for _mime in pkt pka pkz pks pksz; do
+		vinstall "${_appdir}/squashfs-root/usr/share/icons/gnome/48x48/mimetypes/${_mime}.png" 0644 \
+			usr/share/icons/hicolor/48x48/mimetypes "application-x-${_mime}.png"
+	done
+	vmkdir usr/share
+	vcopy "${_appdir}/squashfs-root/usr/share/mime" usr/share
+
+	vinstall ${FILESDIR}/packettracer.desktop 0644 usr/share/applications
+	vinstall ${FILESDIR}/packettracer-ptsa.desktop 0644 usr/share/applications
+
+	vlicense "${_appdir}/squashfs-root/license.txt"
+}

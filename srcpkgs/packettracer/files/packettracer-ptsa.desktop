@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Cisco Packet Tracer (PTSA)
+Comment=Packet Tracer scheme handler
+Exec=packettracer -uri=%u
+Icon=packettracer
+Terminal=false
+Type=Application
+NoDisplay=true
+MimeType=x-scheme-handler/pttp;
