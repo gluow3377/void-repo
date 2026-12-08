@@ -72,6 +72,7 @@ These templates live in [srcpkgs/](srcpkgs/) but are not published, so you have 
 | Package | Why it is not published |
 | --- | --- |
 | [font-times-new-roman](https://corefonts.sourceforge.net) | Restricted license: fonts can't be redistributed |
+| [max-messenger](https://max.ru) | Restricted license: proprietary software, binaries can't be redistributed |
 | [obsidian](https://obsidian.md) | Restricted license: binaries can't be redistributed |
 | [packettracer](https://www.netacad.com/courses/packet-tracer) | Restricted license: Cisco EULA, the .deb must be downloaded from Cisco manually |
 | [PrismLauncher-offline](https://prismlauncher.org) | Prism Launcher patched to allow offline accounts, built locally only |
