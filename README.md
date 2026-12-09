@@ -58,6 +58,7 @@ xbps-query -i -M --repository=https://github.com/gluow3377/void-repo-releases/re
 | [ly](https://codeberg.org/fairyglade/ly) | Lightweight TUI display manager |
 | [noctalia](https://github.com/noctalia-dev/noctalia) | Sleek, customizable desktop shell crafted for Wayland |
 | [noctalia-greeter](https://github.com/noctalia-dev/noctalia-greeter) | Minimal greetd greeter matching the look and feel of Noctalia Shell |
+| [opencode](https://opencode.ai) | Open source AI coding agent (CLI/TUI) |
 | [pokemon-colorscripts](https://gitlab.com/phoneybadger/pokemon-colorscripts) | CLI utility that prints unicode sprites of pokemon to the terminal |
 | [prboom-plus-um](https://github.com/coelckers/prboom-plus) | Doom source port developed from the original PrBoom |
 | [throne](https://throneproj.github.io) | Cross-platform GUI proxy utility powered by sing-box |

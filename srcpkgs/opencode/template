@@ -1,0 +1,26 @@
+# Template file for 'opencode'
+pkgname=opencode
+version=2.5.0
+revision=1
+archs="x86_64"
+hostmakedepends="tar"
+short_desc="Open source AI coding agent (CLI/TUI)"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="MIT"
+homepage="https://opencode.ai"
+changelog="https://github.com/anomalyco/opencode/releases"
+distfiles="https://github.com/anomalyco/opencode/releases/download/v${version}/opencode-linux-x64.tar.gz"
+checksum=2f98ccdfaeb230b02cefc2088cf550bd35bc4e25118d1e4def4da953acd3e128
+nostrip=yes
+
+depends="ripgrep xdg-utils"
+
+do_extract() {
+	mkdir -p "${wrksrc}"
+	tar -xf "${XBPS_SRCDISTDIR}/${pkgname}-${version}/opencode-linux-x64.tar.gz" -C "${wrksrc}"
+}
+
+do_install() {
+	vbin "${wrksrc}/opencode" opencode
+	vlicense "${FILESDIR}/LICENSE"
+}
