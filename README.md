@@ -61,6 +61,7 @@ xbps-query -i -M --repository=https://github.com/gluow3377/void-repo-releases/re
 | [opencode](https://opencode.ai) | Open source AI coding agent (CLI/TUI) |
 | [pokemon-colorscripts](https://gitlab.com/phoneybadger/pokemon-colorscripts) | CLI utility that prints unicode sprites of pokemon to the terminal |
 | [prboom-plus-um](https://github.com/coelckers/prboom-plus) | Doom source port developed from the original PrBoom |
+| [runkit](https://github.com/Letdown2491/runkit) | Graphical manager for runit services |
 | [throne](https://throneproj.github.io) | Cross-platform GUI proxy utility powered by sing-box |
 | [tlottie](https://github.com/dkaraush/tlottie) | Rust library for drawing Lottie animations (build dependency of ayugram-desktop) |
 | [ueberzugpp](https://github.com/jstkdng/ueberzugpp) | Drop-in replacement for ueberzug written in C++ |
