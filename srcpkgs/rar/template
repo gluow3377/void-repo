@@ -1,0 +1,29 @@
+# Template file for 'rar'
+pkgname=rar
+version=7.23
+revision=1
+archs="x86_64"
+depends="glibc libstdc++"
+conf_files="/etc/rarfiles.lst"
+short_desc="Command-line RAR compression utility"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="custom:RAR"
+homepage="https://www.rarlab.com"
+distfiles="https://www.rarlab.com/rar/rarlinux-x64-${version//./}.tar.gz"
+checksum=759b4b6aa0d9f77131882162951193f3a0e54bf60e1d8dc4255aa308accab588
+restricted=yes
+repository=nonfree
+conflicts="unrar"
+nopie=yes
+noverifyrdeps=yes
+
+do_install() {
+	vbin rar
+	vbin unrar
+	vinstall default.sfx 755 usr/lib
+	vconf rarfiles.lst
+
+	cp rar.txt rar.1
+	vman rar.1
+	vlicense license.txt
+}
