@@ -1,10 +1,10 @@
 <div align="center">
 
-# void-repo-releases
+# void-repo
 
 [![Void Linux](https://img.shields.io/badge/Void_Linux-478061?logo=voidlinux&logoColor=white)](https://voidlinux.org)
 [![x86_64-glibc](https://img.shields.io/badge/x86__64-glibc-478061)](#)
-[![Build](https://github.com/gluow3377/void-repo-releases/actions/workflows/repository.yml/badge.svg)](https://github.com/gluow3377/void-repo-releases/actions/workflows/repository.yml)
+[![Build](https://github.com/gluow3377/void-repo/actions/workflows/repository.yml/badge.svg)](https://github.com/gluow3377/void-repo/actions/workflows/repository.yml)
 
 Unofficial XBPS repository for [Void Linux](https://voidlinux.org) with packages
 that are not available in the official repositories.
@@ -16,7 +16,7 @@ that are not available in the official repositories.
 Add the repository (run as root):
 
 ```sh
-echo 'repository=https://github.com/gluow3377/void-repo-releases/releases/download/current' | tee /etc/xbps.d/20-gluow3377.conf
+echo 'repository=https://github.com/gluow3377/void-repo/releases/download/current' | tee /etc/xbps.d/20-gluow3377.conf
 ```
 
 Repository key:
