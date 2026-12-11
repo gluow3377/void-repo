@@ -13,36 +13,16 @@ that are not available in the official repositories.
 
 ## Installation
 
-### 1. Add the repository
+Add the repository (run as root):
 
 ```sh
-echo 'repository=https://github.com/gluow3377/void-repo-releases/releases/download/current' | sudo tee /etc/xbps.d/20-gluow3377.conf
+echo 'repository=https://github.com/gluow3377/void-repo-releases/releases/download/current' | tee /etc/xbps.d/20-gluow3377.conf
 ```
 
-### 2. Sync and import the key
-
-```sh
-sudo xbps-install -S
-```
-
-XBPS will ask you to import the public key. Accept it only if the prompt looks exactly like this:
+Repository key:
 
 ```
-`https://github.com/gluow3377/void-repo-releases/releases/download/current' repository has been RSA signed by "gluow3377 <344402541+gluow3377@users.noreply.github.com>"
 Fingerprint: 8c:63:18:e4:c1:ea:71:a2:92:71:98:92:7c:25:43:13
-Do you want to import this public key? [Y/n]
-```
-
-### 3. Install packages
-
-```sh
-sudo xbps-install helium-bin
-```
-
-List all packages in the repository:
-
-```sh
-xbps-query -i -M --repository=https://github.com/gluow3377/void-repo-releases/releases/download/current -s ''
 ```
 
 ## Packages
@@ -71,7 +51,7 @@ xbps-query -i -M --repository=https://github.com/gluow3377/void-repo-releases/re
 
 ### Templates only
 
-These templates live in [srcpkgs/](srcpkgs/) but are not published, so you have to build them yourself:
+These templates live in [srcpkgs/](srcpkgs/) but are not published:
 
 | Package | Why it is not published |
 | --- | --- |
@@ -83,39 +63,6 @@ These templates live in [srcpkgs/](srcpkgs/) but are not published, so you have 
 | [PrismLauncher-offline](https://prismlauncher.org) | Prism Launcher patched to allow offline accounts, built locally only |
 | [rar](https://www.rarlab.com) | Restricted license: proprietary trial binaries can't be redistributed |
 
-## Building templates yourself
-
-Copy the templates into an up-to-date [void-packages](https://github.com/void-linux/void-packages) clone and build them with `xbps-src`:
-
-```sh
-git clone --depth 1 https://github.com/void-linux/void-packages
-git clone https://github.com/gluow3377/void-repo-releases
-cp -r void-repo-releases/srcpkgs/* void-packages/srcpkgs/
-cd void-packages
-./xbps-src binary-bootstrap
-./xbps-src pkg ly
-sudo xbps-install -R hostdir/binpkgs ly
-```
-
-Restricted packages (`discord`, `font-times-new-roman`, `max-messenger`, `obsidian`, `packettracer`, `rar`) also need this before building:
-
-```sh
-echo XBPS_ALLOW_RESTRICTED=yes >> etc/conf
-```
-
-## How it works
-
-On every push to `main`, [GitHub Actions](.github/workflows/repository.yml) builds the templates in a `void-glibc-full`
-container against the latest void-packages, signs the packages and publishes them as assets of the
-[`current` GitHub Release](https://github.com/gluow3377/void-repo-releases/releases/tag/current).
-Every successful build replaces those assets, so the repository URL above stays stable.
-Only packages whose `version_revision` is not published yet get rebuilt, so a changed template needs a `revision` bump to reach the repository.
-
-The GitHub repository must stay public: XBPS downloads release assets without authentication.
-
 ## License
 
 Released under the [MIT License](LICENSE).
-
----
-*Not affiliated with the official Void Linux project.*
