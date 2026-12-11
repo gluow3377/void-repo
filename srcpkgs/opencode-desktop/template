@@ -1,0 +1,34 @@
+# Template file for 'opencode-desktop'
+pkgname=opencode-desktop
+version=2.5.1
+revision=1
+archs="x86_64"
+depends="alsa-lib at-spi2-atk at-spi2-core atk cairo dbus-libs eudev-libudev expat
+ glib gtk+3 hicolor-icon-theme libcups libgbm libnotify libsecret libX11
+ libXcomposite libXdamage libXext libXfixes libXrandr libXScrnSaver libxcb
+ libxkbcommon libXtst nspr nss pango ripgrep xdg-utils"
+short_desc="Open source AI coding agent (desktop application)"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="MIT"
+homepage="https://opencode.ai"
+changelog="https://github.com/anomalyco/opencode/releases"
+distfiles="https://github.com/anomalyco/opencode/releases/download/v${version}/opencode-desktop-linux-amd64.deb"
+checksum=9c0b7bb8da25c628a7dec41779d242b0fc330a6577238e29d382eb636324d3f2
+nostrip=yes
+noshlibprovides=yes
+
+do_install() {
+	# The .deb installs everything to /opt/OpenCode, and the shipped
+	# desktop entries and AppArmor profile hardcode that path. The bundled
+	# opencode-cli lives in resources/, so no separate CLI dependency.
+	vcopy opt /
+	vcopy usr /
+	rm -rf "${DESTDIR}/usr/share/doc"
+
+	vmkdir usr/bin
+	ln -s /opt/OpenCode/ai.opencode "${DESTDIR}/usr/bin/opencode-desktop"
+
+	vlicense "${FILESDIR}/LICENSE"
+	vlicense opt/OpenCode/LICENSE.electron.txt
+	vlicense opt/OpenCode/LICENSES.chromium.html
+}
