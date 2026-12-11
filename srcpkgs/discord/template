@@ -18,11 +18,11 @@ nostrip=yes
 
 do_install() {
 	# The tarball only ships the launcher: the actual application is
-	# downloaded to ~/.config/discord on first start. launcher.conf must
-	# stay in the same directory as the resolved executable.
+	# downloaded to ~/.config/discord on first start. launcher.conf and
+	# updater_bootstrap must stay in the same directory as the resolved
+	# executable.
 	vinstall discord 755 usr/lib/discord
 	vinstall updater_bootstrap 755 usr/lib/discord
-	[ ! -e postinst.sh ] || vinstall postinst.sh 755 usr/lib/discord
 	vinstall launcher.conf 644 usr/lib/discord
 
 	vmkdir usr/bin
