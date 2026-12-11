@@ -55,6 +55,7 @@ xbps-query -i -M --repository=https://github.com/gluow3377/void-repo-releases/re
 | [font-jetbrains-mono-nerd](https://www.nerdfonts.com) | JetBrains Mono typeface patched with Nerd Fonts glyphs |
 | [helium-bin](https://helium.computer) | Private, fast, and honest Chromium-based web browser |
 | [lavat](https://github.com/AngelJumbo/lavat) | Little program that simulates a lava lamp in the terminal |
+| [luciole](https://github.com/noctalia-dev/luciole) | Native Wayland file manager using Noctalia rendering and controls |
 | [ly](https://codeberg.org/fairyglade/ly) | Lightweight TUI display manager |
 | [noctalia](https://github.com/noctalia-dev/noctalia) | Sleek, customizable desktop shell crafted for Wayland |
 | [noctalia-greeter](https://github.com/noctalia-dev/noctalia-greeter) | Minimal greetd greeter matching the look and feel of Noctalia Shell |
