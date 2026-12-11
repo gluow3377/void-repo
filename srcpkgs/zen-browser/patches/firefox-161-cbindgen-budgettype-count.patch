@@ -1,6 +1,6 @@
 --- a/gfx/wr/webrender/src/texture_cache.rs
 +++ b/gfx/wr/webrender/src/texture_cache.rs
-@@ -275,7 +275,7 @@ impl BudgetType {
+@@ -276,6 +276,6 @@ impl BudgetType {
      const COUNT: usize = 7;
  
 -    const VALUES: [BudgetType; BudgetType::COUNT] = [
