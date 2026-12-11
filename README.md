@@ -74,6 +74,7 @@ These templates live in [srcpkgs/](srcpkgs/) but are not published, so you have 
 
 | Package | Why it is not published |
 | --- | --- |
+| [discord](https://discord.com) | Restricted license: proprietary software, binaries can't be redistributed |
 | [font-times-new-roman](https://corefonts.sourceforge.net) | Restricted license: fonts can't be redistributed |
 | [max-messenger](https://max.ru) | Restricted license: proprietary software, binaries can't be redistributed |
 | [obsidian](https://obsidian.md) | Restricted license: binaries can't be redistributed |
@@ -95,7 +96,7 @@ cd void-packages
 sudo xbps-install -R hostdir/binpkgs ly
 ```
 
-Restricted packages (`font-times-new-roman`, `max-messenger`, `obsidian`, `packettracer`, `rar`) also need this before building:
+Restricted packages (`discord`, `font-times-new-roman`, `max-messenger`, `obsidian`, `packettracer`, `rar`) also need this before building:
 
 ```sh
 echo XBPS_ALLOW_RESTRICTED=yes >> etc/conf

@@ -1,0 +1,37 @@
+# Template file for 'discord'
+pkgname=discord
+version=1.0.174
+revision=1
+archs="x86_64"
+depends="alsa-lib dbus-glib gtk+3 hicolor-icon-theme libnotify nss libXtst libcxx
+ libatomic xdg-utils webrtc-audio-processing libXScrnSaver"
+short_desc="All-in-one voice and text chat application"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="custom:Proprietary"
+homepage="https://discord.com"
+distfiles="https://dl.discordapp.net/apps/linux/${version}/discord-${version}.tar.gz"
+checksum=7cb5d32427b57c854e2206ce1659c3e93c71249ea86026700ce5e168f780a281
+repository=nonfree
+restricted=yes
+nopie=yes
+nostrip=yes
+
+do_install() {
+	# The tarball only ships the launcher: the actual application is
+	# downloaded to ~/.config/discord on first start. launcher.conf must
+	# stay in the same directory as the resolved executable.
+	vinstall discord 755 usr/lib/discord
+	vinstall updater_bootstrap 755 usr/lib/discord
+	[ ! -e postinst.sh ] || vinstall postinst.sh 755 usr/lib/discord
+	vinstall launcher.conf 644 usr/lib/discord
+
+	vmkdir usr/bin
+	ln -s ../lib/discord/discord "${DESTDIR}/usr/bin/discord"
+
+	vinstall discord.desktop 644 usr/share/applications
+	vinstall discord.png 644 usr/share/icons/hicolor/256x256/apps
+}
+
+post_install() {
+	vlicense "${FILESDIR}/LICENSE"
+}
