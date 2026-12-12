@@ -1,0 +1,43 @@
+# Template file for 'librewolf'
+pkgname=librewolf
+version=162.0.1
+revision=1
+archs="x86_64"
+
+_upver="${version%.*}-${version##*.}"
+
+depends="libsecret libgbm eudev-libudev alsa-lib libcups libpulseaudio
+         gtk+3 ffmpeg dbus-glib nss sqlite hicolor-icon-theme"
+short_desc="Community-maintained fork of Firefox, focused on privacy, security and freedom"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="MPL-2.0"
+homepage="https://librewolf.net/"
+changelog="https://codeberg.org/librewolf/bsys6/releases/tag/${_upver}"
+distfiles="https://dl.librewolf.net/librewolf/${_upver}/librewolf-${_upver}-linux-x86_64-package.tar.xz"
+checksum=ad4f4eacec638b978f1b664bfe20557b9f5126ba3cdf24c39b06f67963c2d4b5
+nostrip=yes
+noshlibs=yes
+noverifyrdeps=yes
+
+do_install() {
+	vmkdir opt/librewolf
+	vcopy "*" opt/librewolf
+
+	vmkdir usr/bin
+	ln -sf /opt/librewolf/librewolf "${DESTDIR}/usr/bin/librewolf"
+
+	for size in 16 32 48 64 128; do
+		vmkdir usr/share/icons/hicolor/${size}x${size}/apps
+		vinstall browser/chrome/icons/default/default${size}.png 644 \
+			usr/share/icons/hicolor/${size}x${size}/apps librewolf.png
+	done
+
+	vmkdir usr/share/pixmaps
+	vinstall browser/chrome/icons/default/default128.png 644 \
+		usr/share/pixmaps librewolf.png
+
+	vmkdir usr/share/applications
+	vinstall "${FILESDIR}/librewolf.desktop" 644 usr/share/applications
+
+	vlicense "${FILESDIR}/LICENSE"
+}

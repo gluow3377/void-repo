@@ -35,6 +35,7 @@ Fingerprint: 8c:63:18:e4:c1:ea:71:a2:92:71:98:92:7c:25:43:13
 | [font-jetbrains-mono-nerd](https://www.nerdfonts.com) | JetBrains Mono typeface patched with Nerd Fonts glyphs |
 | [helium-bin](https://helium.computer) | Private, fast, and honest Chromium-based web browser |
 | [lavat](https://github.com/AngelJumbo/lavat) | Little program that simulates a lava lamp in the terminal |
+| [librewolf](https://librewolf.net) | Community-maintained fork of Firefox, focused on privacy, security and freedom |
 | [luciole](https://github.com/noctalia-dev/luciole) | Native Wayland file manager using Noctalia rendering and controls |
 | [ly](https://codeberg.org/fairyglade/ly) | Lightweight TUI display manager |
 | [noctalia](https://github.com/noctalia-dev/noctalia) | Sleek, customizable desktop shell crafted for Wayland |
