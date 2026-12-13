@@ -31,6 +31,7 @@ Fingerprint: 8c:63:18:e4:c1:ea:71:a2:92:71:98:92:7c:25:43:13
 | --- | --- |
 | [adw-gtk3](https://github.com/lassekongo83/adw-gtk3) | Unofficial GTK3 port of the libadwaita theme |
 | [ayugram-desktop](https://github.com/AyuGram/AyuGramDesktop) | Desktop Telegram client with good customisation |
+| [brave](https://brave.com) | Web browser that blocks ads and trackers by default |
 | [font-iosevka-nerd](https://www.nerdfonts.com) | Iosevka typeface patched with Nerd Fonts glyphs |
 | [font-jetbrains-mono-nerd](https://www.nerdfonts.com) | JetBrains Mono typeface patched with Nerd Fonts glyphs |
 | [helium-bin](https://helium.computer) | Private, fast, and honest Chromium-based web browser |

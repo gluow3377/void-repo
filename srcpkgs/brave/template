@@ -1,0 +1,34 @@
+# Template file for 'brave'
+pkgname=brave
+version=1.101.63
+revision=1
+archs="x86_64"
+wrksrc="."
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+depends="alsa-lib gtk+3 hicolor-icon-theme libXScrnSaver libcups libgbm
+ libpulseaudio libsecret nss xdg-utils eudev-libudev"
+short_desc="Web browser that blocks ads and trackers by default"
+license="MPL-2.0"
+homepage="https://brave.com"
+changelog="https://github.com/brave/brave-browser/releases"
+distfiles="https://github.com/brave/brave-browser/releases/download/v${version}/brave-browser-${version}-linux-amd64.zip"
+checksum=4c0803ed1ef38a8a15d5bf06e2cace6ef27d4eb0456968910e20266b0e6509f4
+nostrip=yes
+noshlibprovides=yes
+skiprdeps="/opt/brave/libqt5_shim.so /opt/brave/libqt6_shim.so"
+
+do_install() {
+	vmkdir opt/brave
+	vcopy "*" opt/brave
+	vmkdir usr/bin
+	ln -sf /opt/brave/brave ${DESTDIR}/usr/bin/brave
+	vinstall ${FILESDIR}/brave.desktop 644 usr/share/applications
+
+	for size in 16 24 32 48 64 128 256; do
+		[ -f product_logo_${size}.png ] || continue
+		vinstall product_logo_${size}.png 644 \
+			usr/share/icons/hicolor/${size}x${size}/apps brave.png
+	done
+	vinstall product_logo_128.png 644 usr/share/pixmaps brave.png
+	vlicense LICENSE
+}
