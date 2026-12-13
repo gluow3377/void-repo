@@ -1,0 +1,48 @@
+# Template file for 'ventoy'
+pkgname=ventoy
+version=1.1.19
+revision=1
+archs="x86_64"
+hostmakedepends="xz"
+depends="bash dosfstools gtk+3 hicolor-icon-theme parted polkit util-linux which xz"
+short_desc="Tool to create bootable USB drives from ISO images"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="GPL-3.0-or-later"
+homepage="https://www.ventoy.net"
+changelog="https://github.com/ventoy/Ventoy/releases"
+distfiles="https://github.com/ventoy/Ventoy/releases/download/v${version}/ventoy-${version}-linux.tar.gz"
+checksum=7eaa775fc5ecaef75ee81b5f0e98c976560db8e1d4032190ea8d70144da1e4a9
+nostrip=yes
+# Optional GTK2/Qt5 GUI backends, used on desktops where their libraries exist
+skiprdeps="/opt/ventoy/tool/x86_64/Ventoy2Disk.gtk2
+ /opt/ventoy/tool/x86_64/Ventoy2Disk.qt5"
+
+post_extract() {
+	# Ventoy decompresses its helper tools on first run, do it at build time
+	local f
+	for f in tool/x86_64/*.xz; do
+		[ -f "$f" ] || continue
+		unxz "$f"
+		chmod 0755 "${f%.xz}"
+	done
+}
+
+do_install() {
+	vmkdir opt/ventoy
+	vcopy "*" opt/ventoy
+
+	# Keep only the x86_64 binaries
+	rm -f "${DESTDIR}"/opt/ventoy/VentoyGUI.{aarch64,i386,mips64el}
+	rm -rf "${DESTDIR}"/opt/ventoy/tool/{aarch64,i386,mips64el}
+
+	vbin "${FILESDIR}/ventoy2disk"
+	vbin "${FILESDIR}/ventoygui"
+	vbin "${FILESDIR}/ventoyplugson"
+	vbin "${FILESDIR}/ventoyweb"
+	vbin "${FILESDIR}/ventoyvlnk"
+
+	vinstall "${FILESDIR}/ventoy.png" 644 usr/share/pixmaps
+	vinstall "${FILESDIR}/ventoy.png" 644 usr/share/icons/hicolor/128x128/apps
+	vinstall "${FILESDIR}/ventoy.desktop" 644 usr/share/applications
+	vlicense "${FILESDIR}/COPYING"
+}

@@ -50,6 +50,7 @@ Fingerprint: 8c:63:18:e4:c1:ea:71:a2:92:71:98:92:7c:25:43:13
 | [throne](https://throneproj.github.io) | Cross-platform GUI proxy utility powered by sing-box |
 | [tlottie](https://github.com/dkaraush/tlottie) | Rust library for drawing Lottie animations (build dependency of ayugram-desktop) |
 | [ueberzugpp](https://github.com/jstkdng/ueberzugpp) | Drop-in replacement for ueberzug written in C++ |
+| [ventoy](https://www.ventoy.net) | Tool to create bootable USB drives from ISO images |
 | [zen-browser](https://zen-browser.app) | Privacy-focused web browser based on Firefox |
 
 ### Templates only
