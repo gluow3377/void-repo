@@ -1,5 +1,5 @@
 diff --git a/src/greeter/greeter_sessions.cpp b/src/greeter/greeter_sessions.cpp
-index fa5f17e..7225caa 100644
+index 8020c48..680b953 100644
 --- a/src/greeter/greeter_sessions.cpp
 +++ b/src/greeter/greeter_sessions.cpp
 @@ -37,6 +37,8 @@ namespace {
@@ -30,7 +30,7 @@ index fa5f17e..7225caa 100644
 +
  } // namespace greeter
 diff --git a/src/greeter/greeter_sessions.h b/src/greeter/greeter_sessions.h
-index 870e504..a968f8f 100644
+index ed94183..6ac384e 100644
 --- a/src/greeter/greeter_sessions.h
 +++ b/src/greeter/greeter_sessions.h
 @@ -38,4 +38,6 @@ namespace greeter {
@@ -41,7 +41,7 @@ index 870e504..a968f8f 100644
 +
  } // namespace greeter
 diff --git a/src/main.cpp b/src/main.cpp
-index 31f5367..46ef3d7 100644
+index b5bf501..c5b330e 100644
 --- a/src/main.cpp
 +++ b/src/main.cpp
 @@ -157,6 +157,14 @@ int main(int argc, char* argv[]) {
@@ -68,12 +68,12 @@ index 31f5367..46ef3d7 100644
            "Environment:\n"
            "  GREETD_SOCK           Path to greetd Unix socket\n"
 diff --git a/tests/session_discovery_test.cpp b/tests/session_discovery_test.cpp
-index d646db2..c416079 100644
+index 2a915c8..7ad0768 100644
 --- a/tests/session_discovery_test.cpp
 +++ b/tests/session_discovery_test.cpp
-@@ -109,6 +109,23 @@ namespace {
- 
-     const greeter::SessionOption empty{.name = "Empty", .command = "  ", .desktopNames = {}, .sessionType = "wayland"};
+@@ -118,6 +118,23 @@ namespace {
+         .name = "Empty", .desktopId = "empty", .command = "  ", .desktopNames = {}, .sessionType = "wayland"
+     };
      expect(greeter::sessionArgv(empty).empty(), "whitespace-only Exec= yields empty argv");
 +
 +    greeter::setSessionWrapper("dbus-run-session");
