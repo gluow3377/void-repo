@@ -1,6 +1,6 @@
 # Template file for 'luciole'
 pkgname=luciole
-version=1.1.0
+version=1.2.0
 revision=1
 archs="x86_64"
 build_style=meson
@@ -21,7 +21,7 @@ license="MIT"
 homepage="https://github.com/noctalia-dev/luciole"
 changelog="https://github.com/noctalia-dev/luciole/releases"
 distfiles="${homepage}/archive/refs/tags/v${version}.tar.gz"
-checksum=cb87975e25f1e5108dafbd5671acc1618e33c511744c042815edefa1956665cb
+checksum=129c5b0073b920964cb254d49a4f365b8891a1c38d558cb1e902275323160e08
 
 post_install() {
 	vlicense LICENSE
