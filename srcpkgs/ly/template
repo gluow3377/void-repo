@@ -1,9 +1,9 @@
 # Template file for 'ly'
 pkgname=ly
 version=1.5.1
-revision=1
+revision=2
 archs="x86_64"
-hostmakedepends="pkg-config"
+hostmakedepends="pkg-config zig17"
 makedepends="libxcb-devel pam-devel"
 depends="brightnessctl xauth"
 short_desc="Lightweight TUI display manager"
@@ -11,20 +11,16 @@ maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
 license="WTFPL"
 homepage="https://codeberg.org/fairyglade/ly"
 changelog="https://codeberg.org/fairyglade/ly/releases"
-_zig_version=0.17.1
 distfiles="${homepage}/archive/v${version}.tar.gz
- ${homepage}/releases/download/v${version}/vendor.tar.zst
- https://ziglang.org/download/${_zig_version}/zig-x86_64-linux-${_zig_version}.tar.xz"
+ ${homepage}/releases/download/v${version}/vendor.tar.zst"
 checksum="b94519a010da8ee395a588e3ec855eb7129d2317bbe9c40b8d7ff4aebd9af3a1
- 2173d97c2c1764e7a0657ce6d049823b6dd46ea6a3dea249bf924b63e713a2c3
- 3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a"
-skip_extraction="vendor.tar.zst zig-x86_64-linux-${_zig_version}.tar.xz"
+ 2173d97c2c1764e7a0657ce6d049823b6dd46ea6a3dea249bf924b63e713a2c3"
+skip_extraction="vendor.tar.zst"
 conf_files="/etc/ly/config.ini /etc/ly/startup.sh /etc/pam.d/ly
  /etc/pam.d/ly-autologin /etc/sv/ly/conf"
 
 post_extract() {
 	vsrcextract --no-strip-components vendor.tar.zst
-	vsrcextract -C zig zig-x86_64-linux-${_zig_version}.tar.xz
 }
 
 post_patch() {
@@ -32,7 +28,7 @@ post_patch() {
 }
 
 _zig_build() {
-	"${wrksrc}/zig/zig" build ${makejobs} --release=safe -Dcpu=baseline \
+	zig build ${makejobs} --release=safe -Dcpu=baseline \
 		-Dinit_system=runit "$@"
 }
 
