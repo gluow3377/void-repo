@@ -1,0 +1,25 @@
+# Template file for 'zig17'
+pkgname=zig17
+version=0.17.1
+revision=1
+archs="x86_64"
+conflicts="zig>=0"
+replaces="zig>=0"
+provides="zig-${version}_${revision}"
+short_desc="Programming language designed for robustness, optimality, and clarity"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="MIT"
+homepage="https://ziglang.org"
+changelog="https://ziglang.org/download/0.17.0/release-notes.html"
+distfiles="https://ziglang.org/download/${version}/zig-x86_64-linux-${version}.tar.xz"
+checksum=3581863e3cbcfd0fce0efc682ce7e9e93da96668a977791d356a26d2a7e9b17a
+nostrip=yes
+
+do_install() {
+	vmkdir usr/lib/zig17
+	vcopy "*" usr/lib/zig17
+	vmkdir usr/bin
+	ln -s /usr/lib/zig17/zig "${DESTDIR}/usr/bin/zig"
+
+	vlicense LICENSE
+}
