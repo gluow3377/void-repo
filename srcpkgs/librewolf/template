@@ -1,6 +1,6 @@
 # Template file for 'librewolf'
 pkgname=librewolf
-version=162.0.1
+version=162.0.1.1
 revision=1
 archs="x86_64"
 
@@ -14,7 +14,7 @@ license="MPL-2.0"
 homepage="https://librewolf.net/"
 changelog="https://codeberg.org/librewolf/bsys6/releases/tag/${_upver}"
 distfiles="https://dl.librewolf.net/librewolf/${_upver}/librewolf-${_upver}-linux-x86_64-package.tar.xz"
-checksum=ad4f4eacec638b978f1b664bfe20557b9f5126ba3cdf24c39b06f67963c2d4b5
+checksum=029657261048900c53d2fa7e90fcf093f746a1966e103e686949afd493dc60e7
 nostrip=yes
 noshlibs=yes
 noverifyrdeps=yes
