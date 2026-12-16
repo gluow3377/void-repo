@@ -52,7 +52,7 @@ Fingerprint: 8c:63:18:e4:c1:ea:71:a2:92:71:98:92:7c:25:43:13
 | [ueberzugpp](https://github.com/jstkdng/ueberzugpp) | Drop-in replacement for ueberzug written in C++ |
 | [ventoy](https://www.ventoy.net) | Tool to create bootable USB drives from ISO images |
 | [zen-browser](https://zen-browser.app) | Privacy-focused web browser based on Firefox |
-| [zig17](https://ziglang.org) | Programming language designed for robustness, optimality, and clarity (replaces the official zig package) |
+| [zig17](https://ziglang.org) | Zig 0.17 compiler and standard library, replaces the official zig package |
 
 ### Templates only
 
