@@ -1,6 +1,6 @@
 # Template file for 'throne'
 pkgname=throne
-version=1.4.6
+version=1.4.7
 revision=1
 archs="x86_64"
 build_style=cmake
@@ -15,14 +15,14 @@ maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
 license="GPL-3.0-or-later"
 homepage="https://throneproj.github.io"
 changelog="https://github.com/throneproj/Throne/releases"
-_srslist_commit=200083acfa54bd9ffc60f1d9d72fe4258100ece4
+_srslist_commit=5f3dc048040f50ddc695b9b6eb62683a731aaee6
 distfiles="https://github.com/throneproj/Throne/archive/refs/tags/${version}.tar.gz
  https://cdn.jsdelivr.net/gh/throneproj/routeprofiles@${_srslist_commit}/srslist.h"
-checksum="fdaf7c8d66dd9b23a53ce007b1f871964f665630968d1c48688f7599e33642d8
- 2d653ba8f5445738b55e2f0350d1e420db3137d1a6cd9996b13e8f1df7edef0b"
+checksum="da3b1963035cd1485f858e3c211ce4860cf3560178b986b8f91b13470075b306
+ 3e9c0b4b7e06383835aecd2f985d7c028f3d914f80ed641a97e3f4aef0a0f1a8"
 skip_extraction="srslist.h"
 
-_go_tags="with_clash_api,with_quic,with_wireguard,with_utls,with_dhcp,with_tailscale,with_openvpn,with_openconnect,badlinkname,tfogo_checklinkname0,with_naive_outbound"
+_go_tags="with_clash_api,with_quic,with_wireguard,with_utls,with_dhcp,with_tailscale,with_openvpn,with_openconnect,with_ikev2,badlinkname,tfogo_checklinkname0,with_naive_outbound"
 _protoc_gen_go_version=1.36.12
 _protoc_gen_go_grpc_version=1.6.2
 
@@ -47,9 +47,9 @@ post_build() {
 	(cd gen && protoc -I . --go_out=. --go-grpc_out=. libcore.proto)
 
 	_singbox_version=$(go list -m -f '{{.Version}}' github.com/sagernet/sing-box)
-	go build -p "$XBPS_MAKEJOBS" -v -trimpath -buildmode=pie -o ../build/ThroneCore \
+	go build -p "$XBPS_MAKEJOBS" -v -trimpath -buildmode=pie -mod=readonly -o ../build/ThroneCore \
 		-tags "${_go_tags}" \
-		-ldflags "-linkmode=external -checklinkname=0 -X 'github.com/sagernet/sing-box/constant.Version=${_singbox_version}' -X 'internal/godebug.defaultGODEBUG=multipathtcp=0'"
+		-ldflags "-linkmode=external -checklinkname=0 -X 'github.com/sagernet/sing-box/constant.Version=${_singbox_version}' -X 'runtime.godebugDefault=multipathtcp=0,tlsdemote256ecc=0'"
 }
 
 do_install() {
