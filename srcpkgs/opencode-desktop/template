@@ -1,18 +1,18 @@
 # Template file for 'opencode-desktop'
 pkgname=opencode-desktop
-version=2.6.0
+version=2.6.3
 revision=1
 archs="x86_64"
 depends="alsa-lib at-spi2-atk atk cairo dbus-libs fontconfig hicolor-icon-theme
  libcups libdrm libgbm libX11 libXcomposite libXdamage libXfixes libXrandr
- libxkbcommon libwayland-client nspr nss pango ripgrep xdg-utils"
+ libxkbcommon wayland nspr nss pango ripgrep xdg-utils"
 short_desc="Open source AI coding agent (desktop application)"
 maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
 license="MIT"
 homepage="https://opencode.ai"
 changelog="https://github.com/anomalyco/opencode/releases"
 distfiles="https://github.com/anomalyco/opencode/releases/download/v${version}/opencode-desktop-linux-amd64.deb"
-checksum=853cd9b8e63ce29ebaaa344653b877a7edd828d7cd71672446659dc3b1b9f762
+checksum=5255e3f090484b53c2ac7ac66acc3c8ae7ebd0542ef6d210e433cf9b75820e40
 nostrip=yes
 noshlibprovides=yes
 
@@ -23,7 +23,7 @@ do_install() {
 	# The .deb ships the GUI as /usr/bin/opencode, which clashes with the
 	# opencode CLI package; install it under its own name and point the
 	# compatibility symlink and desktop entries at it.
-	vmove usr/bin/opencode usr/bin/opencode-desktop
+	mv "${DESTDIR}/usr/bin/opencode" "${DESTDIR}/usr/bin/opencode-desktop"
 	ln -sf /usr/bin/opencode-desktop "${DESTDIR}/opt/OpenCode/ai.opencode"
 	sed -i 's|^Exec=/usr/bin/opencode |Exec=/usr/bin/opencode-desktop |' \
 		"${DESTDIR}"/usr/share/applications/*.desktop
