@@ -28,6 +28,19 @@ do_install() {
 	sed -i 's|^Exec=/usr/bin/opencode |Exec=/usr/bin/opencode-desktop |' \
 		"${DESTDIR}"/usr/share/applications/*.desktop
 
+	# The GUI looks for its bundled CLI under /usr/share, but Void's
+	# pkglint rejects ELF binaries there; keep the real files in /usr/lib
+	# and symlink them back.
+	vmkdir usr/lib/opencode
+	mv "${DESTDIR}/usr/share/opencode/opencode-cli" \
+		"${DESTDIR}/usr/lib/opencode/opencode-cli"
+	mv "${DESTDIR}/usr/share/opencode/opencode-cli.version" \
+		"${DESTDIR}/usr/lib/opencode/opencode-cli.version"
+	ln -sf /usr/lib/opencode/opencode-cli \
+		"${DESTDIR}/usr/share/opencode/opencode-cli"
+	ln -sf /usr/lib/opencode/opencode-cli.version \
+		"${DESTDIR}/usr/share/opencode/opencode-cli.version"
+
 	vlicense "${FILESDIR}/LICENSE"
 	vlicense usr/share/doc/opencode/THIRD_PARTY_NOTICES.md
 	rm -rf "${DESTDIR}/usr/share/doc"
