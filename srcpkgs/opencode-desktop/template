@@ -1,6 +1,6 @@
 # Template file for 'opencode-desktop'
 pkgname=opencode-desktop
-version=2.6.3
+version=2.6.4
 revision=1
 archs="x86_64"
 depends="alsa-lib at-spi2-atk atk cairo dbus-libs fontconfig hicolor-icon-theme
@@ -12,7 +12,7 @@ license="MIT"
 homepage="https://opencode.ai"
 changelog="https://github.com/anomalyco/opencode/releases"
 distfiles="https://github.com/anomalyco/opencode/releases/download/v${version}/opencode-desktop-linux-amd64.deb"
-checksum=5255e3f090484b53c2ac7ac66acc3c8ae7ebd0542ef6d210e433cf9b75820e40
+checksum=a78c13757363e961c85a11ca5550fae7ded5f4aa62de9b7a8b9ec9a910b2c011
 nostrip=yes
 noshlibprovides=yes
 
