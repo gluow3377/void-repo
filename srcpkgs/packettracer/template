@@ -1,9 +1,9 @@
 # Template file for 'packettracer'
 # Cisco does not allow redistribution: download
 # CiscoPacketTracer_901_Ubuntu_64bit.deb from netacad.com and place it in
-# hostdir/sources/packettracer-9.0.1/ before building.
+# hostdir/sources/packettracer-9.2.0/ before building.
 pkgname=packettracer
-version=9.0.1
+version=9.2.0
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -13,8 +13,8 @@ short_desc="Cross-platform visual network simulation tool by Cisco"
 maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
 license="custom:Cisco-EULA"
 homepage="https://www.netacad.com/courses/packet-tracer"
-distfiles="CiscoPacketTracer_901_Ubuntu_64bit.deb"
-checksum=3683dd87e779885372ae9a35c1a6e594d12f493e649e7c697408729c1459479b
+distfiles="CiscoPacketTracer_920_Ubuntu_64bit.deb"
+checksum=bc0af618b2d90b5eb89fb146162ef4584f08bec74fd63ed5ea70a8ba1f9d901d
 restricted=yes
 repository=nonfree
 nostrip=yes
