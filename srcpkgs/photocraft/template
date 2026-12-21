@@ -3,6 +3,7 @@ pkgname=photocraft
 version=0.24.6
 revision=1
 archs="x86_64"
+create_wrksrc=yes
 depends="dbus-libs glibc hicolor-icon-theme libgcc libglvnd libX11 libxcb
  libXcursor libXi libxkbcommon libxkbcommon-x11 shared-mime-info vulkan-loader
  wayland"
