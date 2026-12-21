@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>void-repo — packages</title>
+  <meta name="description" content="Unofficial XBPS repository for Void Linux.">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23478061'/%3E%3Cpath d='M8 10l6 6-6 6M17 22h7' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="./">
+      <span class="brand-mark">&gt;_</span>
+      <span>void-repo</span>
+    </a>
+    <a class="github-link" href="https://github.com/gluow3377/void-repo" target="_blank" rel="noopener">
+      GitHub ↗
+    </a>
+  </header>
+
+  <main>
+    <div class="catalog-head">
+      <h1>Packages</h1>
+      <label class="search">
+        <span class="search-icon" aria-hidden="true">⌕</span>
+        <input id="search" type="search" placeholder="Search packages…" autocomplete="off" autofocus>
+      </label>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter packages">
+      <button class="filter is-active" type="button" data-filter="all">All</button>
+      <button class="filter" type="button" data-filter="published">Published</button>
+      <button class="filter" type="button" data-filter="template">Templates only</button>
+    </div>
+
+    <p id="result-info" class="result-info" aria-live="polite"></p>
+    <ul id="package-list" class="package-list"></ul>
+    <div id="empty-state" class="empty" hidden>No packages found.</div>
+  </main>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
