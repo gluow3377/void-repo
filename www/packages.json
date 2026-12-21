@@ -249,6 +249,14 @@
       "published": true
     },
     {
+      "name": "zed",
+      "version": "1.33.0",
+      "description": "High-performance, multiplayer code editor",
+      "homepage": "https://zed.dev/",
+      "license": "GPL-3.0-or-later, Apache-2.0",
+      "published": true
+    },
+    {
       "name": "zen-browser",
       "version": "1.27.1b",
       "description": "Privacy-focused web browser based on Firefox",
