@@ -1,0 +1,57 @@
+# Template file for 'photocraft'
+pkgname=photocraft
+version=0.24.6
+revision=1
+archs="x86_64"
+depends="dbus-libs glibc hicolor-icon-theme libgcc libglvnd libX11 libxcb
+ libXcursor libXi libxkbcommon libxkbcommon-x11 shared-mime-info vulkan-loader
+ wayland"
+short_desc="Open-source, clean-room reimplementation of Adobe Photoshop in pure Rust"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="MIT, Apache-2.0"
+homepage="https://github.com/storytold/photocraft"
+changelog="https://github.com/storytold/photocraft/releases"
+distfiles="https://github.com/storytold/photocraft/releases/download/v${version}/photocraft-${version}-linux-x86_64.deb"
+checksum=56588294050866c4918ef84c8b50f19002ee9f34f5e8e85d787da04f6b72e1c2
+nostrip=yes
+noshlibprovides=yes
+noverifyrdeps=yes
+triggers="gtk-icon-cache update-desktopdb mimedb"
+
+do_install() {
+	vbin usr/bin/photocraft
+	vbin usr/bin/photocraft-cli
+
+	vmkdir usr/share/applications
+	vinstall usr/share/applications/ai.storyteller.photocraft.desktop 644 \
+		usr/share/applications
+
+	vmkdir usr/share/icons
+	vcopy "usr/share/icons/*" usr/share/icons
+
+	vmkdir usr/share/mime
+	vcopy "usr/share/mime/*" usr/share/mime
+
+	vmkdir usr/share/metainfo
+	vcopy "usr/share/metainfo/*" usr/share/metainfo
+
+	vmkdir usr/share/man/man1
+	vcopy "usr/share/man/man1/*" usr/share/man/man1
+
+	vmkdir usr/share/bash-completion/completions
+	vinstall usr/share/bash-completion/completions/photocraft-cli 644 \
+		usr/share/bash-completion/completions
+	vmkdir usr/share/fish/vendor_completions.d
+	vinstall usr/share/fish/vendor_completions.d/photocraft-cli.fish 644 \
+		usr/share/fish/vendor_completions.d
+	vmkdir usr/share/zsh/site-functions
+	vinstall usr/share/zsh/site-functions/_photocraft-cli 644 \
+		usr/share/zsh/site-functions
+
+	for f in usr/share/doc/photocraft/LICENSE-* \
+		usr/share/doc/photocraft/NOTICE \
+		usr/share/doc/photocraft/ATTRIBUTION.md \
+		usr/share/doc/photocraft/OFL-*.txt; do
+		vlicense "$f"
+	done
+}

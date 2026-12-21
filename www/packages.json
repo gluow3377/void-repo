@@ -177,6 +177,14 @@
       "published": false
     },
     {
+      "name": "photocraft",
+      "version": "0.24.6",
+      "description": "Open-source, clean-room reimplementation of Adobe Photoshop in pure Rust",
+      "homepage": "https://github.com/storytold/photocraft",
+      "license": "MIT, Apache-2.0",
+      "published": true
+    },
+    {
       "name": "pokemon-colorscripts",
       "version": "20241019",
       "description": "CLI utility that prints unicode sprites of pokemon to the terminal",
