@@ -249,6 +249,14 @@
       "published": true
     },
     {
+      "name": "vesktop",
+      "version": "1.7.3",
+      "description": "Custom Discord desktop app with Vencord preinstalled",
+      "homepage": "https://vesktop.dev",
+      "license": "GPL-3.0-or-later",
+      "published": true
+    },
+    {
       "name": "zed",
       "version": "1.33.0",
       "description": "High-performance, multiplayer code editor",

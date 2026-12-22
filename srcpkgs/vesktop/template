@@ -1,0 +1,37 @@
+# Template file for 'vesktop'
+pkgname=vesktop
+version=1.7.3
+revision=1
+archs="x86_64"
+depends="alsa-lib at-spi2-atk atk cairo dbus-libs eudev-libudev expat fontconfig
+ glib gtk+3 hicolor-icon-theme libcups libdrm libgbm libnotify libsecret
+ libuuid libX11 libXcomposite libXdamage libXext libXfixes libXrandr
+ libXScrnSaver libXtst libxcb libxkbcommon nspr nss pango xdg-utils"
+short_desc="Custom Discord desktop app with Vencord preinstalled"
+maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
+license="GPL-3.0-or-later"
+homepage="https://vesktop.dev"
+changelog="https://github.com/Vencord/Vesktop/releases"
+distfiles="https://github.com/Vencord/Vesktop/releases/download/v${version}/vesktop_${version}_amd64.deb"
+checksum=10f644c5c2a1ee2532d0b6ddfdeadaaabf4f7c53936876e07c56f4ed22329dbc
+nostrip=yes
+noshlibprovides=yes
+triggers="gtk-icon-cache update-desktopdb"
+
+do_install() {
+	vcopy opt /
+
+	vmkdir usr/bin
+	ln -s /opt/Vesktop/vesktop "${DESTDIR}/usr/bin/vesktop"
+
+	vinstall usr/share/applications/vesktop.desktop 644 \
+		usr/share/applications
+	vinstall usr/share/icons/hicolor/scalable/apps/vesktop.svg 644 \
+		usr/share/icons/hicolor/scalable/apps
+}
+
+post_install() {
+	vlicense opt/Vesktop/LICENSE.electron.txt
+	vlicense opt/Vesktop/LICENSES.chromium.html
+	vlicense "${FILESDIR}/LICENSE"
+}
