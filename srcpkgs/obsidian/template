@@ -1,6 +1,6 @@
 # Template file for 'obsidian'
 pkgname=obsidian
-version=1.15.1
+version=1.16.2
 revision=1
 archs="x86_64"
 depends="hicolor-icon-theme libnotify libsecret xdg-utils"
@@ -10,7 +10,7 @@ license="custom:Proprietary"
 homepage="https://obsidian.md"
 changelog="https://obsidian.md/changelog/"
 distfiles="https://github.com/obsidianmd/obsidian-releases/releases/download/v${version}/obsidian-${version}.tar.gz"
-checksum=09074f0635ecf366307d808d0fec06c01a87a0bcc66da6d34126ceece0eb8519
+checksum=22c9fb2747ce7c960e030087cc3d6fc2a1e4402a09fdb82ec131485a348527bd
 restricted=yes
 repository=nonfree
 nostrip=yes
