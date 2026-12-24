@@ -114,7 +114,7 @@
     },
     {
       "name": "max-messenger",
-      "version": "26.45.1",
+      "version": "26.46.0",
       "description": "MAX messenger client",
       "homepage": "https://max.ru/",
       "license": "custom:Proprietary",
@@ -266,7 +266,7 @@
     },
     {
       "name": "zen-browser",
-      "version": "1.27.1b",
+      "version": "1.28b",
       "description": "Privacy-focused web browser based on Firefox",
       "homepage": "https://zen-browser.app/",
       "license": "GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND MPL-2.0",
@@ -274,7 +274,7 @@
     },
     {
       "name": "zen-browser-i18n-ru",
-      "version": "1.27.1b",
+      "version": "1.28b",
       "description": "Russian language pack for Zen Browser",
       "homepage": "https://zen-browser.app/",
       "license": "MPL-2.0",
