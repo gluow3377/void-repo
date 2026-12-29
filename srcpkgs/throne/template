@@ -1,6 +1,6 @@
 # Template file for 'throne'
 pkgname=throne
-version=1.4.7
+version=1.5.0
 revision=1
 archs="x86_64"
 build_style=cmake
@@ -8,21 +8,21 @@ build_helper=go
 configure_args="-DINPUT_VERSION=${version} -DNKR_PACKAGE=ON
  -DNKR_DESKTOP_EXEC=/usr/bin/throne"
 hostmakedepends="go lld pkg-config protobuf qt6-base qt6-tools"
-makedepends="libX11-devel qt6-base-devel qt6-tools-devel"
-depends="qt6-plugin-tls-openssl"
+makedepends="libX11-devel qt6-base-devel qt6-tools-devel wayland-devel"
+depends="qt6-plugin-tls-openssl wayland"
 short_desc="Cross-platform GUI proxy utility powered by sing-box"
 maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
 license="GPL-3.0-or-later"
 homepage="https://throneproj.github.io"
 changelog="https://github.com/throneproj/Throne/releases"
-_srslist_commit=5f3dc048040f50ddc695b9b6eb62683a731aaee6
+_srslist_commit=4e27a6f09de375fd8fdec59889265a9c79c310f8
 distfiles="https://github.com/throneproj/Throne/archive/refs/tags/${version}.tar.gz
  https://cdn.jsdelivr.net/gh/throneproj/routeprofiles@${_srslist_commit}/srslist.h"
-checksum="da3b1963035cd1485f858e3c211ce4860cf3560178b986b8f91b13470075b306
- 3e9c0b4b7e06383835aecd2f985d7c028f3d914f80ed641a97e3f4aef0a0f1a8"
+checksum="2375876db7230c00ec0638a32fd84662d26b4bc90e422fccbbe1115cf493ab87
+ 0ca5172f3bfdceea2fb217b70ebc8a61c06b0aba8a10a761ecac57229fdb5380"
 skip_extraction="srslist.h"
 
-_go_tags="with_clash_api,with_quic,with_wireguard,with_utls,with_dhcp,with_tailscale,with_openvpn,with_openconnect,with_ikev2,badlinkname,tfogo_checklinkname0,with_naive_outbound"
+_go_tags="with_clash_api,with_quic,with_wireguard,with_utls,with_dhcp,with_openvpn,with_openconnect,with_ikev2,with_sstp,with_tailscale,with_netbird,badlinkname,tfogo_checklinkname0,with_naive_outbound"
 _protoc_gen_go_version=1.36.12
 _protoc_gen_go_grpc_version=1.6.2
 
@@ -49,7 +49,7 @@ post_build() {
 	_singbox_version=$(go list -m -f '{{.Version}}' github.com/sagernet/sing-box)
 	go build -p "$XBPS_MAKEJOBS" -v -trimpath -buildmode=pie -mod=readonly -o ../build/ThroneCore \
 		-tags "${_go_tags}" \
-		-ldflags "-linkmode=external -checklinkname=0 -X 'github.com/sagernet/sing-box/constant.Version=${_singbox_version}' -X 'runtime.godebugDefault=multipathtcp=0,tlsdemote256ecc=0'"
+		-ldflags "-linkmode=external -checklinkname=0 -X 'github.com/sagernet/sing-box/constant.Version=${_singbox_version}' -X 'runtime.godebugDefault=multipathtcp=0,tlsdemote256ecc=0,x509sslcertoverrideplatform=0'"
 }
 
 do_install() {

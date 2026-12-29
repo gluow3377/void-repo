@@ -154,7 +154,7 @@
     },
     {
       "name": "opencode",
-      "version": "2.6.7",
+      "version": "2.7.0",
       "description": "Open source AI coding agent (CLI/TUI)",
       "homepage": "https://opencode.ai",
       "license": "MIT",
@@ -162,7 +162,7 @@
     },
     {
       "name": "opencode-desktop",
-      "version": "2.6.7",
+      "version": "2.7.0",
       "description": "Open source AI coding agent (desktop application)",
       "homepage": "https://opencode.ai",
       "license": "MIT",
@@ -218,7 +218,7 @@
     },
     {
       "name": "throne",
-      "version": "1.4.7",
+      "version": "1.5.0",
       "description": "Cross-platform GUI proxy utility powered by sing-box",
       "homepage": "https://throneproj.github.io",
       "license": "GPL-3.0-or-later",
