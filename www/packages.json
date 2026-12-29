@@ -178,7 +178,7 @@
     },
     {
       "name": "photocraft",
-      "version": "0.24.6",
+      "version": "0.25.0",
       "description": "Open-source, clean-room reimplementation of Adobe Photoshop in pure Rust",
       "homepage": "https://github.com/storytold/photocraft",
       "license": "MIT, Apache-2.0",

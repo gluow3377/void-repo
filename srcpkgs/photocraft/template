@@ -1,6 +1,6 @@
 # Template file for 'photocraft'
 pkgname=photocraft
-version=0.24.6
+version=0.25.0
 revision=1
 archs="x86_64"
 create_wrksrc=yes
@@ -13,7 +13,7 @@ license="MIT, Apache-2.0"
 homepage="https://github.com/storytold/photocraft"
 changelog="https://github.com/storytold/photocraft/releases"
 distfiles="https://github.com/storytold/photocraft/releases/download/v${version}/photocraft-${version}-linux-x86_64.deb"
-checksum=56588294050866c4918ef84c8b50f19002ee9f34f5e8e85d787da04f6b72e1c2
+checksum=bcc4da6d04f95f13eb0d93c876d2f1d6ca083bd0c3be47fa90985684534e4eec
 nostrip=yes
 noshlibprovides=yes
 noverifyrdeps=yes
