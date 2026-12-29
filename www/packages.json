@@ -26,7 +26,7 @@
     },
     {
       "name": "brave",
-      "version": "1.101.68",
+      "version": "1.102.73",
       "description": "Web browser that blocks ads and trackers by default",
       "homepage": "https://brave.com",
       "license": "MPL-2.0",
