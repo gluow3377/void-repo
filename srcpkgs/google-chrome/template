@@ -21,17 +21,14 @@ do_install() {
 	vcopy opt /
 	vcopy usr /
 
-	# Install the icons
 	for size in 16 24 32 48 64 128 256; do
 		vmkdir usr/share/icons/hicolor/${size}x${size}/apps
 		mv ${DESTDIR}/opt/google/chrome/product_logo_${size}.png \
 		   ${DESTDIR}/usr/share/icons/hicolor/${size}x${size}/apps/google-chrome.png
 	done
 
-	# Remove unused icons
 	rm -f ${DESTDIR}/opt/google/chrome/*.xpm
 
-	# Remove the Debian/Ubuntu crontab
 	rm -rf ${DESTDIR}/opt/google/chrome/cron
 
 	vlicense "${FILESDIR}/google-chrome-eula.md"

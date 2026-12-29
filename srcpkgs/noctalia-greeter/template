@@ -22,7 +22,6 @@ tags="greeter"
 make_dirs="/var/lib/noctalia-greeter 0750 _greeter _greeter"
 
 post_patch() {
-	# void greetd uses _greeter rather than upstream's greeter account.
 	vsed -i 's/0750 greeter greeter/0750 _greeter _greeter/' data/tmpfiles.d/noctalia-greeter.conf
 }
 

@@ -30,7 +30,6 @@ skip_extraction="gng-${_gng_rev}.tar.gz app-detection-${_appdet_rev}.tar.gz"
 triggers="gsettings-schemas gtk-icon-cache update-desktopdb"
 
 post_extract() {
-	# The magpie and app-rummage submodules are not included in the archive
 	rm -rf subprojects/magpie
 	vsrcextract -C subprojects/magpie "gng-${_gng_rev}.tar.gz"
 	vsrcextract -C subprojects/magpie/platform-linux/crates/app-rummage \

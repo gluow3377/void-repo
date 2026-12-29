@@ -18,7 +18,6 @@ conflicts="prboom-plus>=0"
 nocross=yes
 
 pre_patch() {
-	# Fix line endings of file for patching
 	sed -i 's;\r;;g' src/gl_shader.c
 }
 

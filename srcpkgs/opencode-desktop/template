@@ -20,17 +20,11 @@ do_install() {
 	vcopy opt /
 	vcopy usr /
 
-	# The .deb ships the GUI as /usr/bin/opencode, which clashes with the
-	# opencode CLI package; install it under its own name and point the
-	# compatibility symlink and desktop entries at it.
 	mv "${DESTDIR}/usr/bin/opencode" "${DESTDIR}/usr/bin/opencode-desktop"
 	ln -sf /usr/bin/opencode-desktop "${DESTDIR}/opt/OpenCode/ai.opencode"
 	sed -i 's|^Exec=/usr/bin/opencode |Exec=/usr/bin/opencode-desktop |' \
 		"${DESTDIR}"/usr/share/applications/*.desktop
 
-	# The GUI looks for its bundled CLI under /usr/share, but Void's
-	# pkglint rejects ELF binaries there; keep the real files in /usr/lib
-	# and symlink them back.
 	vmkdir usr/lib/opencode
 	mv "${DESTDIR}/usr/share/opencode/opencode-cli" \
 		"${DESTDIR}/usr/lib/opencode/opencode-cli"

@@ -6,7 +6,7 @@
 [![x86_64-glibc](https://img.shields.io/badge/x86__64-glibc-478061)](#)
 [![Build](https://github.com/gluow3377/void-repo/actions/workflows/repository.yml/badge.svg)](https://github.com/gluow3377/void-repo/actions/workflows/repository.yml)
 
-Unofficial XBPS repository for [Void Linux](https://voidlinux.org) with packages
+Unofficial XBPS repository for Void Linux with packages
 that are not available in the official repositories.
 
 </div>

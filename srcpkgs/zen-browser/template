@@ -169,6 +169,5 @@ do_install() {
 
 	rm -rf ${DESTDIR}/usr/{include,lib/zen-devel,share/idl}
 
-	# https://bugzilla.mozilla.org/show_bug.cgi?id=658850
 	ln -sf zen "${DESTDIR}/usr/lib/zen/zen-bin"
 }

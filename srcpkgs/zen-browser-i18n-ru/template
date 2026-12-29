@@ -1,7 +1,4 @@
 # Template file for 'zen-browser-i18n-ru'
-#
-# THIS PKG MUST BE SYNCHRONIZED WITH "srcpkgs/zen-browser".
-#
 pkgname=zen-browser-i18n-ru
 version=1.28b
 revision=1
