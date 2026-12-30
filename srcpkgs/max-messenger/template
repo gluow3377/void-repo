@@ -1,8 +1,8 @@
 # Template file for 'max-messenger'
 pkgname=max-messenger
-version=26.46.0
+version=26.46.1
 revision=1
-_build=87845
+_build=88674
 archs="x86_64"
 create_wrksrc=yes
 depends="alsa-lib ca-certificates glib gsettings-desktop-schemas gtk+3
@@ -18,7 +18,7 @@ maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
 license="custom:Proprietary"
 homepage="https://max.ru/"
 distfiles="https://download.max.ru/linux/deb/pool/main/m/max/MAX-${version}.${_build}.deb"
-checksum=491cf8bfe0d8963ce1d3138d5a53613aab2da9db3f8f7f96300e8bdbdae33a12
+checksum=bee59b23714e69a89cdcf8019b76082d49a5d69858c0621126fc1187e7f8fc7e
 repository=nonfree
 restricted=yes
 nopie=yes
