@@ -25,6 +25,14 @@
       "published": true
     },
     {
+      "name": "bazaar",
+      "version": "0.10.1",
+      "description": "FlatHub-first app store for GNOME",
+      "homepage": "https://usebazaar.org/",
+      "license": "GPL-3.0-or-later",
+      "published": true
+    },
+    {
       "name": "brave",
       "version": "1.102.73",
       "description": "Web browser that blocks ads and trackers by default",
