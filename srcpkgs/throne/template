@@ -1,6 +1,6 @@
 # Template file for 'throne'
 pkgname=throne
-version=1.5.0
+version=1.5.1
 revision=1
 archs="x86_64"
 build_style=cmake
@@ -15,11 +15,11 @@ maintainer="gluow3377 <344402541+gluow3377@users.noreply.github.com>"
 license="GPL-3.0-or-later"
 homepage="https://throneproj.github.io"
 changelog="https://github.com/throneproj/Throne/releases"
-_srslist_commit=4e27a6f09de375fd8fdec59889265a9c79c310f8
+_srslist_commit=5b976ec29bbc914281c58f72aaf071c835039d0c
 distfiles="https://github.com/throneproj/Throne/archive/refs/tags/${version}.tar.gz
  https://cdn.jsdelivr.net/gh/throneproj/routeprofiles@${_srslist_commit}/srslist.h"
-checksum="2375876db7230c00ec0638a32fd84662d26b4bc90e422fccbbe1115cf493ab87
- 0ca5172f3bfdceea2fb217b70ebc8a61c06b0aba8a10a761ecac57229fdb5380"
+checksum="dd6bafd22942f777e3609af5456ac4f7d300da5600e4bafa22e5a28e48d7d6d5
+ f806be37f154d2add0043418dd454e30d0afc260d0c81c23feeaabcc61232198"
 skip_extraction="srslist.h"
 
 _go_tags="with_clash_api,with_quic,with_wireguard,with_utls,with_dhcp,with_openvpn,with_openconnect,with_ikev2,with_sstp,with_tailscale,with_netbird,badlinkname,tfogo_checklinkname0,with_naive_outbound"

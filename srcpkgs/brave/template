@@ -1,6 +1,6 @@
 # Template file for 'brave'
 pkgname=brave
-version=1.102.73
+version=1.102.74
 revision=1
 archs="x86_64"
 wrksrc="."
@@ -12,7 +12,7 @@ license="MPL-2.0"
 homepage="https://brave.com"
 changelog="https://github.com/brave/brave-browser/releases"
 distfiles="https://github.com/brave/brave-browser/releases/download/v${version}/brave-browser-${version}-linux-amd64.zip"
-checksum=613161204e9841700780fee89e085ddb75abaf47f49396339d2d37f01fa24992
+checksum=8fbb6ba3807e5ca8755950b3b6bed981b7ce69ba13009c1ebd474e103d39a3d6
 nostrip=yes
 noshlibprovides=yes
 skiprdeps="/opt/brave/libqt5_shim.so /opt/brave/libqt6_shim.so"

@@ -52,6 +52,8 @@ def collect() -> list[dict]:
     local_only = load_local_only()
     packages = []
     for template_path in sorted((ROOT / "srcpkgs").glob("*/template")):
+        if template_path.parent.is_symlink():
+            continue
         name = template_path.parent.name
         text = template_path.read_text()
         version = read_var(text, "version")

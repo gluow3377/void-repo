@@ -18,7 +18,7 @@
     },
     {
       "name": "ayugram-desktop",
-      "version": "7.2.9",
+      "version": "7.6.0",
       "description": "Desktop Telegram client with good customisation",
       "homepage": "https://github.com/AyuGram/AyuGramDesktop",
       "license": "GPL-3.0-or-later, OpenSSL",
@@ -34,7 +34,7 @@
     },
     {
       "name": "brave",
-      "version": "1.102.73",
+      "version": "1.102.74",
       "description": "Web browser that blocks ads and trackers by default",
       "homepage": "https://brave.com",
       "license": "MPL-2.0",
@@ -250,7 +250,7 @@
     },
     {
       "name": "throne",
-      "version": "1.5.0",
+      "version": "1.5.1",
       "description": "Cross-platform GUI proxy utility powered by sing-box",
       "homepage": "https://throneproj.github.io",
       "license": "GPL-3.0-or-later",
