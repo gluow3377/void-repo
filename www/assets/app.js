@@ -34,7 +34,7 @@
       if (activeFilter === "published" && !pkg.published) return false;
       if (activeFilter === "template" && pkg.published) return false;
       if (!terms.length) return true;
-      const haystack = [pkg.name, pkg.description, pkg.version, pkg.license]
+      const haystack = [pkg.name, pkg.description, pkg.version, pkg.revision, pkg.license]
         .join(" ")
         .toLowerCase();
       return terms.every((term) => haystack.includes(term));
@@ -56,6 +56,7 @@
               <p class="package-name">
                 ${nameHtml}
                 <span class="package-version">${escapeHtml(pkg.version)}</span>
+                ${pkg.revision ? `<span class="package-revision" title="Package revision">r${escapeHtml(pkg.revision)}</span>` : ""}
               </p>
               <p class="package-desc">${escapeHtml(pkg.description)}</p>
             </div>

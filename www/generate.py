@@ -57,6 +57,7 @@ def collect() -> list[dict]:
         name = template_path.parent.name
         text = template_path.read_text()
         version = read_var(text, "version")
+        revision = read_var(text, "revision")
         description = read_var(text, "short_desc")
         homepage = read_var(text, "homepage").replace("${version}", version)
         license_ = read_var(text, "license")
@@ -73,6 +74,7 @@ def collect() -> list[dict]:
             {
                 "name": name,
                 "version": version,
+                "revision": revision,
                 "description": description,
                 "homepage": homepage,
                 "license": license_,

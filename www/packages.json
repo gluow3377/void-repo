@@ -3,6 +3,7 @@
     {
       "name": "PrismLauncher-offline",
       "version": "12.0.0",
+      "revision": "1",
       "description": "Custom launcher for Minecraft",
       "homepage": "https://prismlauncher.org/",
       "license": "GPL-3.0-only",
@@ -11,6 +12,7 @@
     {
       "name": "adw-gtk3",
       "version": "6.5",
+      "revision": "1",
       "description": "Unofficial GTK3 port of the libadwaita theme",
       "homepage": "https://github.com/lassekongo83/adw-gtk3",
       "license": "LGPL-2.1-only",
@@ -19,6 +21,7 @@
     {
       "name": "ayugram-desktop",
       "version": "7.6.0",
+      "revision": "1",
       "description": "Desktop Telegram client with good customisation",
       "homepage": "https://github.com/AyuGram/AyuGramDesktop",
       "license": "GPL-3.0-or-later, OpenSSL",
@@ -27,6 +30,7 @@
     {
       "name": "bazaar",
       "version": "0.10.2",
+      "revision": "1",
       "description": "FlatHub-first app store for GNOME",
       "homepage": "https://usebazaar.org/",
       "license": "GPL-3.0-or-later",
@@ -35,6 +39,7 @@
     {
       "name": "brave",
       "version": "1.102.74",
+      "revision": "1",
       "description": "Web browser that blocks ads and trackers by default",
       "homepage": "https://brave.com",
       "license": "MPL-2.0",
@@ -43,6 +48,7 @@
     {
       "name": "discord",
       "version": "1.0.177",
+      "revision": "1",
       "description": "All-in-one voice and text chat application",
       "homepage": "https://discord.com",
       "license": "custom:Proprietary",
@@ -51,6 +57,7 @@
     {
       "name": "font-iosevka-nerd",
       "version": "3.5.1",
+      "revision": "1",
       "description": "Iosevka typeface patched with Nerd Fonts glyphs",
       "homepage": "https://www.nerdfonts.com",
       "license": "OFL-1.1",
@@ -59,6 +66,7 @@
     {
       "name": "font-jetbrains-mono-nerd",
       "version": "3.5.1",
+      "revision": "1",
       "description": "JetBrains Mono typeface patched with Nerd Fonts glyphs",
       "homepage": "https://www.nerdfonts.com",
       "license": "OFL-1.1",
@@ -67,6 +75,7 @@
     {
       "name": "font-times-new-roman",
       "version": "2.82",
+      "revision": "1",
       "description": "Times New Roman typeface from Microsoft core fonts",
       "homepage": "https://corefonts.sourceforge.net",
       "license": "custom:MFLA",
@@ -75,6 +84,7 @@
     {
       "name": "google-chrome",
       "version": "159.0.8154.112",
+      "revision": "1",
       "description": "Attempt at creating a safer, faster, and more stable browser",
       "homepage": "https://www.google.com/chrome/",
       "license": "custom:Proprietary",
@@ -83,6 +93,7 @@
     {
       "name": "helium-bin",
       "version": "0.23.4.1",
+      "revision": "1",
       "description": "Private, fast, and honest Chromium-based web browser",
       "homepage": "https://helium.computer",
       "license": "GPL-3.0-only",
@@ -91,6 +102,7 @@
     {
       "name": "lavat",
       "version": "3.0.0",
+      "revision": "1",
       "description": "Little program that simulates a lava lamp in the terminal",
       "homepage": "https://github.com/AngelJumbo/lavat",
       "license": "MIT",
@@ -99,6 +111,7 @@
     {
       "name": "libglib-testing",
       "version": "0.2.0",
+      "revision": "1",
       "description": "Lib providing test harnesses and mock classes complementing GLib classes",
       "homepage": "https://gitlab.gnome.org/pwithnall/libglib-testing",
       "license": "LGPL-2.1-or-later",
@@ -107,6 +120,7 @@
     {
       "name": "libgsystemservice",
       "version": "0.3.0",
+      "revision": "1",
       "description": "Common components needed for building services to be exposed on D-Bus",
       "homepage": "https://gitlab.gnome.org/pwithnall/libgsystemservice",
       "license": "LGPL-2.1-or-later",
@@ -115,6 +129,7 @@
     {
       "name": "librewolf",
       "version": "162.0.1.1",
+      "revision": "1",
       "description": "Community-maintained fork of Firefox, focused on privacy, security and freedom",
       "homepage": "https://librewolf.net/",
       "license": "MPL-2.0",
@@ -123,6 +138,7 @@
     {
       "name": "luciole",
       "version": "1.3.0",
+      "revision": "1",
       "description": "Native Wayland file manager using Noctalia rendering and controls",
       "homepage": "https://github.com/noctalia-dev/luciole",
       "license": "MIT",
@@ -131,6 +147,7 @@
     {
       "name": "ly",
       "version": "1.5.1",
+      "revision": "2",
       "description": "Lightweight TUI display manager",
       "homepage": "https://codeberg.org/fairyglade/ly",
       "license": "WTFPL",
@@ -139,6 +156,7 @@
     {
       "name": "malcontent",
       "version": "0.14.0",
+      "revision": "2",
       "description": "Parental controls library",
       "homepage": "https://gitlab.freedesktop.org/pwithnall/malcontent",
       "license": "LGPL-2.1-or-later",
@@ -147,6 +165,7 @@
     {
       "name": "max-messenger",
       "version": "26.46.1",
+      "revision": "1",
       "description": "MAX messenger client",
       "homepage": "https://max.ru/",
       "license": "custom:Proprietary",
@@ -155,6 +174,7 @@
     {
       "name": "mission-center",
       "version": "1.2.0",
+      "revision": "1",
       "description": "System monitor for CPU, memory, disk, network and GPU usage",
       "homepage": "https://missioncenter.io",
       "license": "GPL-3.0-or-later",
@@ -163,6 +183,7 @@
     {
       "name": "noctalia",
       "version": "5.8.0",
+      "revision": "1",
       "description": "Sleek, customizable desktop shell crafted for Wayland",
       "homepage": "https://github.com/noctalia-dev/noctalia",
       "license": "MIT",
@@ -171,6 +192,7 @@
     {
       "name": "noctalia-greeter",
       "version": "1.7.3",
+      "revision": "1",
       "description": "Minimal greetd login greeter with a bundled wlroots compositor",
       "homepage": "https://github.com/noctalia-dev/noctalia-greeter",
       "license": "MIT AND (Apache-2.0 OR MIT)",
@@ -179,6 +201,7 @@
     {
       "name": "obsidian",
       "version": "1.16.2",
+      "revision": "1",
       "description": "Knowledge base that works on top of local Markdown files",
       "homepage": "https://obsidian.md",
       "license": "custom:Proprietary",
@@ -187,6 +210,7 @@
     {
       "name": "opencode",
       "version": "2.7.0",
+      "revision": "1",
       "description": "Open source AI coding agent (CLI/TUI)",
       "homepage": "https://opencode.ai",
       "license": "MIT",
@@ -195,6 +219,7 @@
     {
       "name": "opencode-desktop",
       "version": "2.7.0",
+      "revision": "1",
       "description": "Open source AI coding agent (desktop application)",
       "homepage": "https://opencode.ai",
       "license": "MIT",
@@ -203,6 +228,7 @@
     {
       "name": "packettracer",
       "version": "9.2.0",
+      "revision": "1",
       "description": "Cross-platform visual network simulation tool by Cisco",
       "homepage": "https://www.netacad.com/courses/packet-tracer",
       "license": "custom:Cisco-EULA",
@@ -211,6 +237,7 @@
     {
       "name": "photocraft",
       "version": "0.25.0",
+      "revision": "1",
       "description": "Open-source, clean-room reimplementation of Adobe Photoshop in pure Rust",
       "homepage": "https://github.com/storytold/photocraft",
       "license": "MIT, Apache-2.0",
@@ -219,6 +246,7 @@
     {
       "name": "pokemon-colorscripts",
       "version": "20241019",
+      "revision": "1",
       "description": "CLI utility that prints unicode sprites of pokemon to the terminal",
       "homepage": "https://gitlab.com/phoneybadger/pokemon-colorscripts",
       "license": "MIT",
@@ -227,6 +255,7 @@
     {
       "name": "prboom-plus-um",
       "version": "2.6.66",
+      "revision": "1",
       "description": "Doom source port developed from the original PrBoom",
       "homepage": "https://github.com/coelckers/prboom-plus",
       "license": "GPL-2.0-or-later",
@@ -235,6 +264,7 @@
     {
       "name": "rar",
       "version": "7.30",
+      "revision": "1",
       "description": "Command-line RAR compression utility",
       "homepage": "https://www.rarlab.com",
       "license": "custom:RAR",
@@ -243,6 +273,7 @@
     {
       "name": "runkit",
       "version": "1.4.0",
+      "revision": "1",
       "description": "Graphical manager for runit services",
       "homepage": "https://github.com/Letdown2491/runkit",
       "license": "MIT",
@@ -251,6 +282,7 @@
     {
       "name": "throne",
       "version": "1.5.1",
+      "revision": "1",
       "description": "Cross-platform GUI proxy utility powered by sing-box",
       "homepage": "https://throneproj.github.io",
       "license": "GPL-3.0-or-later",
@@ -259,6 +291,7 @@
     {
       "name": "tlottie",
       "version": "1.0.7",
+      "revision": "1",
       "description": "Rust library for drawing Lottie animations",
       "homepage": "https://github.com/dkaraush/tlottie",
       "license": "MIT",
@@ -267,6 +300,7 @@
     {
       "name": "ueberzugpp",
       "version": "2.9.11",
+      "revision": "1",
       "description": "Drop-in replacement for ueberzug written in C++",
       "homepage": "https://github.com/jstkdng/ueberzugpp",
       "license": "GPL-3.0-or-later",
@@ -275,6 +309,7 @@
     {
       "name": "ventoy",
       "version": "1.1.19",
+      "revision": "1",
       "description": "Tool to create bootable USB drives from ISO images",
       "homepage": "https://www.ventoy.net",
       "license": "GPL-3.0-or-later",
@@ -283,6 +318,7 @@
     {
       "name": "vesktop",
       "version": "1.7.3",
+      "revision": "1",
       "description": "Custom Discord desktop app with Vencord preinstalled",
       "homepage": "https://vesktop.dev",
       "license": "GPL-3.0-or-later",
@@ -291,6 +327,7 @@
     {
       "name": "zed",
       "version": "1.33.0",
+      "revision": "1",
       "description": "High-performance, multiplayer code editor",
       "homepage": "https://zed.dev/",
       "license": "GPL-3.0-or-later, Apache-2.0",
@@ -299,6 +336,7 @@
     {
       "name": "zen-browser",
       "version": "1.28b",
+      "revision": "1",
       "description": "Privacy-focused web browser based on Firefox",
       "homepage": "https://zen-browser.app/",
       "license": "GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND MPL-2.0",
@@ -307,6 +345,7 @@
     {
       "name": "zen-browser-i18n-ru",
       "version": "1.28b",
+      "revision": "1",
       "description": "Russian language pack for Zen Browser",
       "homepage": "https://zen-browser.app/",
       "license": "MPL-2.0",
@@ -315,6 +354,7 @@
     {
       "name": "zig17",
       "version": "0.17.1",
+      "revision": "1",
       "description": "Programming language designed for robustness, optimality, and clarity",
       "homepage": "https://ziglang.org",
       "license": "MIT",

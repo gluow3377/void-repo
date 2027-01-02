@@ -237,6 +237,17 @@ h1 {
   font-weight: 400;
 }
 
+.package-revision {
+  padding: 0.1rem 0.35rem;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 0.66rem;
+  font-weight: 400;
+  white-space: nowrap;
+}
+
 .package-desc {
   margin: 0.2rem 0 0;
   color: var(--muted);
