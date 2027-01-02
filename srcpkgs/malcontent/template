@@ -1,12 +1,12 @@
 # Template file for 'malcontent'
 pkgname=malcontent
 version=0.14.0
-revision=1
+revision=2
 _gvdbcommit=466fc22016cf0981424e7121557611942191992f
 _tinycdbver=0.81
 build_style=meson
 hostmakedepends="pkg-config gtk-doc gettext itstool
- gobject-introspection desktop-file-utils"
+ gobject-introspection desktop-file-utils gi-docgen"
 makedepends="accountsservice-devel elogind-devel glib-devel gtk4-devel
  libadwaita-devel flatpak-devel libsoup3-devel gnome-desktop-devel
  pam-devel libgsystemservice-devel libglib-testing-devel"

@@ -103,7 +103,6 @@ _tdesktop_rust_build() {
 }
 
 pre_configure() {
-	# Significantly decrease size of debug executable
 	CFLAGS="${CFLAGS/ -g/ -g1}"
 	CXXFLAGS="${CXXFLAGS/ -g/ -g1}"
 	_tdesktop_rust_build
