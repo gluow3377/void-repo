@@ -19,6 +19,10 @@
       "'": "&#39;",
     }[ch]));
 
+  const repoUrl = "https://github.com/gluow3377/void-repo";
+  const templateUrl = (name) =>
+    `${repoUrl}/blob/main/srcpkgs/${encodeURIComponent(name)}/template`;
+
   const safeUrl = (value) => {
     try {
       const url = new URL(value, window.location.href);
@@ -44,6 +48,7 @@
       .map((pkg) => {
         const homepage = safeUrl(pkg.homepage);
         const name = escapeHtml(pkg.name);
+        const template = templateUrl(pkg.name);
         const nameHtml = homepage
           ? `<a href="${escapeHtml(homepage)}" target="_blank" rel="noopener">${name} ↗</a>`
           : name;
@@ -52,6 +57,7 @@
           : '<span class="badge badge-template">template</span>';
         return `
           <li class="package ${pkg.published ? "" : "is-template"}">
+            <a class="package-template-link" href="${escapeHtml(template)}" target="_blank" rel="noopener" aria-label="Open ${name} template"></a>
             <div class="package-main">
               <p class="package-name">
                 ${nameHtml}
