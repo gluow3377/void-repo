@@ -73,6 +73,13 @@ if [ ! -d "$VP/.git" ]; then
 fi
 printf 'XBPS_CHROOT_CMD=uchroot\n' > "$VP/etc/conf"
 
+if [ -f "$ROOT/.ci/shlibs" ]; then
+    while IFS= read -r line || [ -n "$line" ]; do
+        case "$line" in ''|'#'*) continue ;; esac
+        grep -qxF -- "$line" "$VP/common/shlibs" || printf '%s\n' "$line" >> "$VP/common/shlibs"
+    done < "$ROOT/.ci/shlibs"
+fi
+
 templates=()
 for dir in "$ROOT"/srcpkgs/*/; do
     name=${dir%/}
