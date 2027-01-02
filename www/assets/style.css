@@ -204,7 +204,8 @@ h1 {
   transition: border-color 0.15s ease, background 0.15s ease;
 }
 
-.package:hover {
+.package:hover,
+.package:focus-within {
   border-color: var(--border-hover);
   background: var(--surface-hover);
 }

@@ -38,7 +38,15 @@
       if (activeFilter === "published" && !pkg.published) return false;
       if (activeFilter === "template" && pkg.published) return false;
       if (!terms.length) return true;
-      const haystack = [pkg.name, pkg.description, pkg.version, pkg.revision, pkg.license]
+      const haystack = [
+        pkg.name,
+        pkg.description,
+        pkg.version,
+        pkg.revision,
+        pkg.revision ? `r${pkg.revision}` : "",
+        pkg.revision ? `${pkg.version}_${pkg.revision}` : "",
+        pkg.license,
+      ]
         .join(" ")
         .toLowerCase();
       return terms.every((term) => haystack.includes(term));
